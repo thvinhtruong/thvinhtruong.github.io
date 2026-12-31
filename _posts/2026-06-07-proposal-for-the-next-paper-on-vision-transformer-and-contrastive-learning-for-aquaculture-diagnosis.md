@@ -1,8 +1,8 @@
 ---
-title: "Proposal for the Next Paper on Vision Transformer and Contrastive Learning for Aquaculture Diagnosis"
+title: "Proposal for the Next Paper on Vision Transformer and Contrastive Learning for Aquaculture Diagnosis [AI-Generated]"
 date: 2026-06-07 17:05:38 +0200
 categories: [research]
-tags: [vision-transformer, self-supervised-learning, xai, edge-deployment, aquaculture]
+tags: [vision-transformer, self-supervised-learning, xai, edge-deployment, aquaculture, AI-Generated]
 mermaid: true
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Neural Networks from First Principles"
+title: "Neural Networks from First Principles [AI Content]"
 date: 2026-05-21 10:00:00 +0700
 categories: [ml]
 tags: [neural-networks, math, backprop]

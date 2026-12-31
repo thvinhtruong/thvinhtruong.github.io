@@ -1,7 +1,7 @@
 ---
-title: "TimeCMA: LLM-Empowered Multivariate Time Series Forecasting via Cross-Modality Alignment"
+title: "TimeCMA: LLM-Empowered Multivariate Time Series Forecasting via Cross-Modality Alignment [AI-Generated]"
 date: 2026-06-05 14:38:03 +0200
-categories: [machine-learning]
+categories: [machine-learning, AI-Generated]
 tags: [time-series, llm, forecasting, deep-learning]
 ---
 
